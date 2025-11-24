@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти - ГрінТех Індастріз</title>
+</head>
+<body>
+
+    <header>
+        <img src="img/logo.png" alt="Логотип ГрінТех Індастріз" width="150">
+        <h1>Центр підтримки клієнтів</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="activities.html">Напрями діяльності</a></li>
+                <li><a href="feedback.html">Зворотній зв’язок</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Електронна приймальня</h2>
+        <p>Ми цінуємо вашу думку. Заповніть форму для офіційного звернення до представників корпорації.</p>
+
+        <form action="#" method="POST">
+
+            <fieldset>
+                <legend>Персональна інформація заявника</legend>
+
+                <div>
+                    <label for="full_name">1. Прізвище, ім’я, по батькові:</label><br>
+                    <input type="text" id="full_name" name="full_name" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="email">2. Контактний E-mail:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="age">3. Ваш вік:</label><br>
+                    <input type="number" id="age" name="age" min="18" max="100">
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="education">4. Рівень освіти:</label><br>
+                    <select id="education" name="education">
+                        <option value="">-- Оберіть зі списку --</option>
+                        <option value="full">Повна середня</option>
+                        <option value="incomplete">Неповна вища</option>
+                        <option value="higher">Вища</option>
+                        <option value="professional">Професійна (спеціальна)</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <br>
+
+            <div>
+                <label for="purpose">5. Мета вашого звернення:</label><br>
+                <select id="purpose" name="purpose">
+                    <option value="cooperation">Пропозиція співпраці (B2B)</option>
+                    <option value="complaint">Скарга на порушення права власності</option>
+                    <option value="suggestion">Інвестиційна пропозиція</option>
+                    <option value="error">Технічна помилка на сайті</option>
+                </select>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="details">6. Детальний опис звернення:</label><br>
+                <textarea 
+                    id="details" 
+                    name="details" 
+                    maxlength="2000" 
+                    rows="10"
+                    cols="50"
+                    placeholder="Викладіть суть питання (до 2000 символів)..."
+                ></textarea>
+            </div>
+
+            <br>
+
+            <div>
+                <input type="checkbox" id="consent" name="consent" required>
+                <label for="consent">Я даю згоду на обробку моїх персональних даних.</label>
+            </div>
+            
+            <br>
+
+            <div>
+                <button type="submit">Надіслати звернення</button>
+                <button type="reset">Очистити поля</button>
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Корпорація "ГрінТех Індастріз". Всі права захищено.</p>
+    </footer>
+
+</body>
+</html>
